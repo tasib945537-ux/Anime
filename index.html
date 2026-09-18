@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Kairo anime discovery powered by Jikan API">
+  <title>Kairo — Anime discovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header"><a class="logo" href="#">✦ KAIRO</a><nav><a href="#browse">Browse</a><a href="#top-anime">Top anime</a><a href="#watching">Watchlist</a></nav><button class="ghost" id="theme">◐</button></header>
+  <main>
+    <section class="hero" id="top"><div><p class="eyebrow">JIKAN API · MYANIMELIST DATA</p><h1>Find your next<br><em>favorite story.</em></h1><p class="lead">Explore anime with transparent, live metadata: studios, themes, ratings, episodes, trailers, characters, and more.</p><form id="searchForm" class="search"><input id="query" placeholder="Search anime..." aria-label="Search anime"><button>Search</button></form><div class="chips"><button data-query="One Piece">One Piece</button><button data-query="Frieren">Frieren</button><button data-query="Attack on Titan">Attack on Titan</button></div></div><div class="hero-orb">✦<small>DISCOVER<br>MORE</small></div></section>
+    <section class="section" id="top-anime"><div class="section-title"><div><p class="eyebrow">LIVE FROM JIKAN</p><h2>Top anime <em>right now</em></h2></div><span id="status">Loading…</span></div><div class="grid" id="animeGrid"></div></section>
+    <section class="section" id="browse"><div class="section-title"><div><p class="eyebrow">SEARCH RESULTS</p><h2>Explore the <em>catalog</em></h2></div></div><div class="grid" id="searchGrid"><p class="muted">Search for a title above to begin exploring.</p></div></section>
+    <section class="section" id="watching"><div class="section-title"><div><p class="eyebrow">YOUR COLLECTION</p><h2>My <em>watchlist</em></h2></div><button class="ghost" id="clearList">Clear all</button></div><div class="grid" id="listGrid"><p class="muted">Your watchlist is empty. Add anime from any card.</p></div></section>
+  </main>
+  <div class="modal" id="modal"><div class="modal-box"><button class="close" id="close">×</button><div id="details"></div></div></div>
+  <div class="toast" id="toast"></div><footer>✦ KAIRO <span>Metadata provided live by the Jikan API · Unofficial MyAnimeList API</span></footer>
+  <script src="app.js"></script>
+</body></html>
